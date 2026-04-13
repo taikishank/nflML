@@ -1,0 +1,20 @@
+# Layer 1 — coordinator fingerprinting.
+#
+# Produces a fixed-dimension identity vector per (offensive_coordinator, season)
+# from raw tendency statistics. The vector gets concatenated onto Layer 2's
+# feature set via the lag-one-season policy defined in the pipeline.
+
+fingerprint:
+  # PCA target dimension. Small relative to the ~36-dim tendency vector, but
+  # the explained-variance printout at training time tells us whether 8 was
+  # the right call — if PC1 dominates (>60%), reduce; if the tail is fat,
+  # raise.
+  n_components: 8
+
+  # Coordinator-seasons with fewer than this many offensive snaps are excluded
+  # from PCA fitting (interim coordinators, post-firing stints). These keys
+  # get a zero vector at lookup time, along with a has_fingerprint=0 flag at
+  # Layer 2 integration.
+  min_plays_per_season: 200
+
+  random_state: 42

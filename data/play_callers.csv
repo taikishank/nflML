@@ -1,0 +1,358 @@
+season,team,offensive_coordinator,start_week,end_week
+2025,New England Patriots,Josh McDaniels,1.0,18.0
+2024,New England Patriots,Alex Van Pelt,1.0,18.0
+2023,New England Patriots,Bill O'Brien,1.0,18.0
+2022,New England Patriots,Matt Patricia,1.0,18.0
+2021,New England Patriots,Josh McDaniels,1.0,18.0
+2020,New England Patriots,Josh McDaniels,1.0,17.0
+2019,New England Patriots,Josh McDaniels,1.0,17.0
+2018,New England Patriots,Josh McDaniels,1.0,17.0
+2017,New England Patriots,Josh McDaniels,1.0,17.0
+2016,New England Patriots,Josh McDaniels,1.0,17.0
+2025,Buffalo Bills,Joe Brady,1.0,18.0
+2024,Buffalo Bills,Joe Brady,1.0,18.0
+2023,Buffalo Bills,Joe Brady,11.0,18.0
+2023,Buffalo Bills,Ken Dorsey,1.0,10.0
+2022,Buffalo Bills,Ken Dorsey,1.0,18.0
+2021,Buffalo Bills,Brian Daboll,1.0,18.0
+2020,Buffalo Bills,Brian Daboll,1.0,17.0
+2019,Buffalo Bills,Brian Daboll,1.0,17.0
+2018,Buffalo Bills,Brian Daboll,1.0,17.0
+2017,Buffalo Bills,Rick Dennison,1.0,17.0
+2016,Buffalo Bills,Anthony Lynn,1.0,17.0
+2025,Miami Dolphins,Mike McDaniel,1.0,18.0
+2024,Miami Dolphins,Mike McDaniel,1.0,18.0
+2023,Miami Dolphins,Mike McDaniel,1.0,18.0
+2022,Miami Dolphins,Mike McDaniel,1.0,18.0
+2021,Miami Dolphins,George Godsey,1.0,18.0
+2020,Miami Dolphins,George Godsey,1.0,17.0
+2019,Miami Dolphins,Chad O'Shea,1.0,17.0
+2018,Miami Dolphins,Adam Gase,1.0,17.0
+2017,Miami Dolphins,Adam Gase,1.0,17.0
+2016,Miami Dolphins,Adam Gase,1.0,17.0
+2025,New York Jets,Tanner Engstrand,1.0,18.0
+2024,New York Jets,Nathaniel Hackett,1.0,5.0
+2024,New York Jets,Todd Downing,6.0,18.0
+2023,New York Jets,Nathaniel Hackett,1.0,18.0
+2022,New York Jets,Mike LaFleur,1.0,18.0
+2021,New York Jets,Mike LaFleur,1.0,18.0
+2020,New York Jets,Dowell Loggains,1.0,17.0
+2019,New York Jets,Dowell Loggains,1.0,17.0
+2018,New York Jets,Jeremy Bates,1.0,17.0
+2017,New York Jets,John Morton,1.0,17.0
+2016,New York Jets,Chan Gailey,1.0,17.0
+2025,Jacksonville Jaguars,Liam Coen,1.0,18.0
+2024,Jacksonville Jaguars,Press Taylor,1.0,18.0
+2023,Jacksonville Jaguars,Press Taylor,1.0,18.0
+2022,Jacksonville Jaguars,Press Taylor,1.0,18.0
+2021,Jacksonville Jaguars,Darrell Bevell,1.0,15.0
+2021,Jacksonville Jaguars,Brian Schottenheimer,16.0,18.0
+2020,Jacksonville Jaguars,Jay Gruden,1.0,17.0
+2019,Jacksonville Jaguars,John DeFilippo,1.0,17.0
+2018,Jacksonville Jaguars,Nathaniel Hackett,1.0,12.0
+2018,Jacksonville Jaguars,Scott Milanovich,13.0,17.0
+2017,Jacksonville Jaguars,Nathaniel Hackett,1.0,17.0
+2016,Jacksonville Jaguars,Greg Olson,1.0,8.0
+2016,Jacksonville Jaguars,Nathaniel Hackett,9.0,17.0
+2025,Houston Texans,Nick Caley,1.0,18.0
+2024,Houston Texans,Bobby Slowik,1.0,18.0
+2023,Houston Texans,Bobby Slowik,1.0,18.0
+2022,Houston Texans,Pep Hamilton,1.0,18.0
+2021,Houston Texans,Tim Kelly,1.0,18.0
+2020,Houston Texans,Tim Kelly,1.0,17.0
+2019,Houston Texans,Tim Kelly,1.0,17.0
+2018,Houston Texans,Bill O'Brien,1.0,17.0
+2017,Houston Texans,Bill O'Brien,1.0,17.0
+2016,Houston Texans,Bill O'Brien,1.0,17.0
+2025,Indianapolis Colts,Shane Steichen,1.0,18.0
+2024,Indianapolis Colts,Shane Steichen,1.0,18.0
+2023,Indianapolis Colts,Shane Steichen,1.0,18.0
+2022,Indianapolis Colts,Marcus Brady,1.0,9.0
+2022,Indianapolis Colts,Parks Frazier,10.0,18.0
+2021,Indianapolis Colts,Marcus Brady,1.0,18.0
+2020,Indianapolis Colts,Frank Reich,1.0,17.0
+2019,Indianapolis Colts,Frank Reich,1.0,17.0
+2018,Indianapolis Colts,Frank Reich,1.0,17.0
+2017,Indianapolis Colts,Rob Chudzinksi,1.0,17.0
+2016,Indianapolis Colts,Rob Chudzinski,1.0,17.0
+2025,Tennessee Titans,Brian Callahan,1.0,3.0
+2025,Tennessee Titans,Bo Hardegree,4.0,18.0
+2024,Tennessee Titans,Brian Callahan,1.0,18.0
+2023,Tennessee Titans,Tim Kelly,1.0,18.0
+2022,Tennessee Titans,Todd Downing,1.0,18.0
+2021,Tennessee Titans,Todd Downing,1.0,18.0
+2020,Tennessee Titans,Arthur Smith,1.0,17.0
+2019,Tennessee Titans,Arthur Smith,1.0,17.0
+2018,Tennessee Titans,Matt LaFleur,1.0,17.0
+2017,Tennessee Titans,Terry Robiskie,1.0,17.0
+2016,Tennessee Titans,Terry Robiskie,1.0,17.0
+2025,Pittsburgh Steelers,Arthur Smith,1.0,18.0
+2024,Pittsburgh Steelers,Arthur Smith,1.0,18.0
+2023,Pittsburgh Steelers,Matt Canada,1.0,11.0
+2023,Pittsburgh Steelers,Mike Sullivan,12.0,18.0
+2022,Pittsburgh Steelers,Matt Canada,1.0,18.0
+2021,Pittsburgh Steelers,Matt Canada,1.0,18.0
+2020,Pittsburgh Steelers,Randy Fichtner,1.0,17.0
+2019,Pittsburgh Steelers,Randy Fichtner,1.0,17.0
+2018,Pittsburgh Steelers,Randy Fichtner,1.0,17.0
+2017,Pittsburgh Steelers,Todd Haley,1.0,17.0
+2016,Pittsburgh Steelers,Todd Haley,1.0,17.0
+2025,Baltimore Ravens,Todd Monken,1.0,18.0
+2024,Baltimore Ravens,Todd Monken,1.0,18.0
+2023,Baltimore Ravens,Todd Monken,1.0,18.0
+2022,Baltimore Ravens,Greg Roman,1.0,18.0
+2021,Baltimore Ravens,Greg Roman,1.0,18.0
+2020,Baltimore Ravens,Greg Roman,1.0,17.0
+2019,Baltimore Ravens,Greg Roman,1.0,17.0
+2018,Baltimore Ravens,John Harbaugh,1.0,17.0
+2017,Baltimore Ravens,Marty Mornhinweg,1.0,17.0
+2016,Baltimore Ravens,Marc Trestman,1.0,5.0
+2016,Baltimore Ravens,Marty Mornhinweg,6.0,17.0
+2025,Cincinnati Bengals,Zac Taylor,1.0,18.0
+2024,Cincinnati Bengals,Zac Taylor,1.0,18.0
+2023,Cincinnati Bengals,Zac Taylor,1.0,18.0
+2022,Cincinnati Bengals,Zac Taylor,1.0,18.0
+2021,Cincinnati Bengals,Zac Taylor,1.0,18.0
+2020,Cincinnati Bengals,Zac Taylor,1.0,17.0
+2019,Cincinnati Bengals,Zac Taylor,1.0,17.0
+2018,Cincinnati Bengals,Bill Lazor,1.0,17.0
+2017,Cincinnati Bengals,Ken Zampese,1.0,2.0
+2017,Cincinnati Bengals,Bill Lazor,3.0,17.0
+2016,Cincinnati Bengals,Ken Zampese,1.0,17.0
+2025,Cleveland Browns,Kevin Stefanski,1.0,18.0
+2024,Cleveland Browns,Kevin Stefanski,1.0,7.0
+2024,Cleveland Browns,Ken Dorsey,8.0,18.0
+2023,Cleveland Browns,Kevin Stefanski,1.0,18.0
+2022,Cleveland Browns,Kevin Stefanski,1.0,18.0
+2021,Cleveland Browns,Kevin Stefanski,1.0,18.0
+2020,Cleveland Browns,Kevin Stefanski,1.0,17.0
+2019,Cleveland Browns,Freddie Kitchens,1.0,17.0
+2018,Cleveland Browns,Todd Haley,1.0,8.0
+2018,Cleveland Browns,Freddie Kitchens,9.0,17.0
+2017,Cleveland Browns,Hue Jackson,1.0,17.0
+2016,Cleveland Browns,Hue Jackson,1.0,17.0
+2025,Denver Broncos,Sean Payton,1.0,18.0
+2024,Denver Broncos,Sean Payton,1.0,18.0
+2023,Denver Broncos,Sean Payton,1.0,18.0
+2022,Denver Broncos,Nathaniel Hackett,1.0,10.0
+2022,Denver Broncos,Klint Kubiak,11.0,18.0
+2021,Denver Broncos,Pat Shurmur,1.0,9.0
+2021,Denver Broncos,Mike Shula,10.0,10.0
+2021,Denver Broncos,Pat Shurmur,11.0,18.0
+2020,Denver Broncos,Pat Shurmur,1.0,17.0
+2019,Denver Broncos,Rich Scangarello,1.0,17.0
+2018,Denver Broncos,Bill Musgrave,1.0,17.0
+2017,Denver Broncos,Mike McCoy,1.0,11.0
+2017,Denver Broncos,Bill Musgrave,12.0,17.0
+2016,Denver Broncos,Rick Dennison,1.0,17.0
+2025,Los Angeles Chargers,Greg Roman,1.0,18.0
+2024,Los Angeles Chargers,Greg Roman,1.0,18.0
+2023,Los Angeles Chargers,Kellen Moore,1.0,18.0
+2022,Los Angeles Chargers,Joe Lombardi,1.0,18.0
+2021,Los Angeles Chargers,Joe Lombardi,1.0,18.0
+2020,Los Angeles Chargers,Shane Steichen,1.0,17.0
+2019,Los Angeles Chargers,Ken Weisenhunt,1.0,8.0
+2019,Los Angeles Chargers,Shane Steichen,9.0,17.0
+2018,Los Angeles Chargers,Ken Weisenhunt,1.0,17.0
+2017,Los Angeles Chargers,Ken Weisenhunt,1.0,17.0
+2016,San Diego Chargers,Ken Weisenhunt,1.0,17.0
+2025,Kansas City Chiefs,Andy Reid,1.0,18.0
+2024,Kansas City Chiefs,Andy Reid,1.0,18.0
+2023,Kansas City Chiefs,Andy Reid,1.0,18.0
+2022,Kansas City Chiefs,Andy Reid,1.0,18.0
+2021,Kansas City Chiefs,Andy Reid,1.0,18.0
+2020,Kansas City Chiefs,Andy Reid,1.0,17.0
+2019,Kansas City Chiefs,Andy Reid,1.0,17.0
+2018,Kansas City Chiefs,Andy Reid,1.0,17.0
+2017,Kansas City Chiefs,Andy Reid,1.0,17.0
+2016,Kansas City Chiefs,Andy Reid,1.0,17.0
+2025,Las Vegas Raiders,Chip Kelly,1.0,12.0
+2025,Las Vegas Raiders,Greg Olson,13.0,18.0
+2024,Las Vegas Raiders,Luke Getsy,1.0,18.0
+2023,Las Vegas Raiders,Josh McDaniels,1.0,8.0
+2023,Las Vegas Raiders,Antonio Pierce,9.0,18.0
+2022,Las Vegas Raiders,Josh McDaniels,1.0,18.0
+2021,Las Vegas Raiders,Greg Olson,1.0,18.0
+2020,Las Vegas Raiders,Greg Olson,1.0,17.0
+2019,Las Vegas Raiders,Greg Olson,1.0,17.0
+2018,Las Vegas Raiders,Greg Olson,1.0,17.0
+2017,Las Vegas Raiders,Todd Downing,1.0,17.0
+2016,Las Vegas Raiders,Bill Musgrave,1.0,17.0
+2025,Philadelphia Eagles,Kevin Patullo,1.0,18.0
+2024,Philadelphia Eagles,Kellen Moore,1.0,18.0
+2023,Philadelphia Eagles,Brian Johnson,1.0,18.0
+2022,Philadelphia Eagles,Shane Steichen,1.0,18.0
+2021,Philadelphia Eagles,Shane Steichen,1.0,18.0
+2020,Philadelphia Eagles,Doug Pederson,1.0,17.0
+2019,Philadelphia Eagles,Doug Pederson,1.0,17.0
+2018,Philadelphia Eagles,Doug Pederson,1.0,17.0
+2017,Philadelphia Eagles,Doug Pederson,1.0,17.0
+2016,Philadelphia Eagles,Doug Pederson,1.0,17.0
+2025,Dallas Cowboys,Brian Schottenheimer,1.0,18.0
+2024,Dallas Cowboys,Mike McCarthy,1.0,18.0
+2023,Dallas Cowboys,Mike McCarthy,1.0,18.0
+2022,Dallas Cowboys,Kellen Moore,1.0,18.0
+2021,Dallas Cowboys,Kellen Moore,1.0,18.0
+2020,Dallas Cowboys,Kellen Moore,1.0,17.0
+2019,Dallas Cowboys,Kellen Moore,1.0,17.0
+2018,Dallas Cowboys,Jason Garrett,1.0,17.0
+2017,Dallas Cowboys,Jason Garrett,1.0,17.0
+2016,Dallas Cowboys,Json Garrett,1.0,17.0
+2025,Washington Commanders,Kliff Kingsbury,1.0,18.0
+2024,Washington Commanders,Kliff Kingsbury,1.0,18.0
+2023,Washington Commanders,Eric Bieniemy,1.0,18.0
+2022,Washington Commanders,Scott Turner,1.0,18.0
+2021,Washington Commanders,Scott Turner,1.0,18.0
+2020,Washington Commanders,Scott Turner,1.0,17.0
+2019,Washington Redskins,Jay Gruden,1.0,5.0
+2019,Washington Redskins,Bill Callahan,6.0,17.0
+2018,Washington Redskins,Jay Gruden,1.0,17.0
+2017,Washington Redskins,Jay Gruden,1.0,17.0
+2016,Washington Redskins,Jay Gruden,1.0,17.0
+2025,New York Giants,Mike Kafka,1.0,18.0
+2024,New York Giants,Brian Daboll,1.0,18.0
+2023,New York Giants,Mike Kafka,1.0,18.0
+2022,New York Giants,Mike Kafka,1.0,18.0
+2021,New York Giants,Jason Garrett,1.0,18.0
+2020,New York Giants,Jason Garrett,1.0,17.0
+2019,New York Giants,Pat Shurmur,1.0,17.0
+2018,New York Giants,Pat Shurmur,1.0,17.0
+2017,New York Giants,Ben McAdoo,1.0,13.0
+2017,New York Giants,Steve Spagnuolo,14.0,17.0
+2016,New York Giants,Ben McAdoo,1.0,17.0
+2025,Carolina Panthers,Dave Canales,1.0,18.0
+2024,Carolina Panthers,Dave Canales,1.0,18.0
+2023,Carolina Panthers,Thomas Brown,11.0,18.0
+2023,Carolina Panthers,Frank Reich,1.0,10.0
+2022,Carolina Panthers,Matt Rhule,1.0,5.0
+2022,Carolina Panthers,Ben McAdoo,6.0,18.0
+2021,Carolina Panthers,Joe Brady,1.0,12.0
+2021,Carolina Panthers,Jeff Nixon,13.0,18.0
+2020,Carolina Panthers,Joe Brady,1.0,17.0
+2019,Carolina Panthers,Norv Turner,1.0,13.0
+2019,Carolina Panthers,Scott Turner,14.0,17.0
+2018,Carolina Panthers,Norv Turner,1.0,17.0
+2017,Carolina Panthers,Mike Shula,1.0,17.0
+2016,Carolina Panthers,Mike Shula,1.0,17.0
+2025,Tampa Bay Buccaneers,Josh Grizzard,1.0,18.0
+2024,Tampa Bay Buccaneers,Liam Coen,1.0,18.0
+2023,Tampa Bay Buccaneers,Dave Canales,1.0,18.0
+2022,Tampa Bay Buccaneers,Byron Leftwich,1.0,18.0
+2021,Tampa Bay Buccaneers,Byron Leftwich,1.0,18.0
+2020,Tampa Bay Buccaneers,Byron Leftwich,1.0,17.0
+2019,Tampa Bay Buccaneers,Byron Leftwich,1.0,17.0
+2018,Tampa Bay Buccaneers,Todd Monken,1.0,9.0
+2018,Tampa Bay Buccaneers,Dirk Koetter,10.0,17.0
+2017,Tampa Bay Buccaneers,Todd Monken,1.0,17.0
+2016,Tampa Bay Buccaneers,Todd Monken,1.0,17.0
+2025,Atlanta Falcons,Zac Robinson,1.0,18.0
+2024,Atlanta Falcons,Zac Robinson,1.0,18.0
+2023,Atlanta Falcons,Arthur Smith,1.0,18.0
+2022,Atlanta Falcons,Arthur Smith,1.0,18.0
+2021,Atlanta Falcons,Arthur Smith,1.0,18.0
+2020,Atlanta Falcons,Dirk Koetter,1.0,17.0
+2019,Atlanta Falcons,Dirk Koetter,1.0,17.0
+2018,Atlanta Falcons,Steve Sarkisian,1.0,17.0
+2017,Atlanta Falcons,Steve Sarkisian,1.0,17.0
+2016,Atlanta Falcons,Kyle Shanahan,1.0,17.0
+2025,New Orleans Saints,Kellen Moore,1.0,18.0
+2024,New Orleans Saints,Klint Kubiak,1.0,18.0
+2023,New Orleans Saints,Pete Carmichael,1.0,18.0
+2022,New Orleans Saints,Pete Carmichael,1.0,18.0
+2021,New Orleans Saints,Sean Payton,1.0,14.0
+2021,New Orleans Saints,Pete Carmichael,15.0,15.0
+2021,New Orleans Saints,Sean Payton,16.0,18.0
+2020,New Orleans Saints,Sean Payton,1.0,2.0
+2020,New Orleans Saints,Sean Payton,4.0,17.0
+2020,New Orleans Saints,Pete Carmichael,3.0,3.0
+2019,New Orleans Saints,Sean Payton,1.0,17.0
+2018,New Orleans Saints,Sean Payton,1.0,17.0
+2017,New Orleans Saints,Sean Payton,1.0,17.0
+2016,New Orleans Saints,Sean Payton,1.0,17.0
+2025,Chicago Bears,Ben Johnson,1.0,18.0
+2024,Chicago Bears,Shane Waldron,1.0,10.0
+2024,Chicago Bears,Thomas Brown,11.0,13.0
+2024,Chicago Bears,Chris Beatty,14.0,18.0
+2023,Chicago Bears,Luke Getsy,1.0,18.0
+2022,Chicago Bears,Luke Getsy,1.0,18.0
+2021,Chicago Bears,Bill Lazor,1.0,18.0
+2020,Chicago Bears,Bill Lazor,1.0,17.0
+2019,Chicago Bears,Matt Nagy,1.0,17.0
+2018,Chicago Bears,Matt Nagy,1.0,17.0
+2017,Chicago Bears,Dowell Loggains,1.0,17.0
+2016,Chicago Bears,Dowell Loggains,1.0,17.0
+2025,Green Bay Packers,Adam Stenavich,1.0,18.0
+2024,Green Bay Packers,Matt LaFleur,1.0,18.0
+2023,Green Bay Packers,Matt LaFleur,1.0,18.0
+2022,Green Bay Packers,Matt LaFleur,1.0,18.0
+2021,Green Bay Packers,Matt LaFleur,1.0,18.0
+2020,Green Bay Packers,Matt LaFleur,1.0,17.0
+2019,Green Bay Packers,Matt LaFleur,1.0,17.0
+2018,Green Bay Packers,Mike McCarthy,1.0,13.0
+2018,Green Bay Packers,Joe Philbin,14.0,17.0
+2017,Green Bay Packers,Mike McCarthy,1.0,17.0
+2016,Green Bay Packers,Mike McCarthy,1.0,17.0
+2025,Detroit Lions,John Morton,1.0,9.0
+2025,Detroit Lions,Dan Campbell,10.0,18.0
+2024,Detroit Lions,Ben Johnson,1.0,18.0
+2023,Detroit Lions,Ben Johnson,1.0,18.0
+2022,Detroit Lions,Ben Johnson,1.0,18.0
+2021,Detroit Lions,Anthony Lynn,1.0,10.0
+2021,Detroit Lions,Dan Campbell,11.0,18.0
+2020,Detroit Lions,Darrell Bevell,13.0,17.0
+2020,Detroit Lions,Matt Patricia,1.0,12.0
+2019,Detroit Lions,Darell Bevell,1.0,17.0
+2018,Detroit Lions,Jim Bob Cooter,1.0,17.0
+2017,Detroit Lions,Jim Bob Cooter,1.0,17.0
+2016,Detroit Lions,Jim Bob Cooter,1.0,17.0
+2025,Minnesota Vikings,Kevin O'Connell,1.0,18.0
+2024,Minnesota Vikings,Kevin O'Connell,1.0,18.0
+2023,Minnesota Vikings,Kevin O'Connell,1.0,18.0
+2022,Minnesota Vikings,Kevin O'Connell,1.0,18.0
+2021,Minnesota Vikings,Mike Zimmer,1.0,18.0
+2020,Minnesota Vikings,Mike Zimmer,1.0,17.0
+2019,Minnesota Vikings,Mike Zimmer,1.0,17.0
+2018,Minnesota Vikings,Mike Zimmer,1.0,17.0
+2017,Minnesota Vikings,Mike Zimmer,1.0,17.0
+2016,Minnesota Vikings,Mike Zimmer,1.0,17.0
+2025,Seattle Seahawks,Klint Kubiak,1.0,18.0
+2024,Seattle Seahawks,Ryan Grubb,1.0,18.0
+2023,Seattle Seahawks,Shane Waldron,1.0,18.0
+2022,Seattle Seahawks,Shane Waldron,1.0,18.0
+2021,Seattle Seahawks,Shane Waldron,1.0,18.0
+2020,Seattle Seahawks,Brian Schottenheimer,1.0,17.0
+2019,Seattle Seahawks,Brian Schottenheimer,1.0,17.0
+2018,Seattle Seahawks,Brian Schottenheimer,1.0,17.0
+2017,Seattle Seahawks,Darrell Bevell,1.0,17.0
+2016,Seattle Seahawks,Darrell Bevell,1.0,17.0
+2025,Los Angeles Rams,Sean McVay,1.0,18.0
+2024,Los Angeles Rams,Sean McVay,1.0,18.0
+2023,Los Angeles Rams,Sean McVay,1.0,18.0
+2022,Los Angeles Rams,Sean McVay,1.0,18.0
+2021,Los Angeles Rams,Sean McVay,1.0,18.0
+2020,Los Angeles Rams,Sean McVay,1.0,17.0
+2019,Los Angeles Rams,Sean McVay,1.0,17.0
+2018,Los Angeles Rams,Sean McVay,1.0,17.0
+2017,Los Angeles Rams,Sean McVay,1.0,17.0
+2016,Los Angeles Rams,Jeff Fisher,1.0,17.0
+2025,San Francisco 49ers,Kyle Shanahan,1.0,18.0
+2024,San Francisco 49ers,Kyle Shanahan,1.0,18.0
+2023,San Francisco 49ers,Kyle Shanahan,1.0,18.0
+2022,San Francisco 49ers,Kyle Shanahan,1.0,18.0
+2021,San Francisco 49ers,Kyle Shanahan,1.0,18.0
+2020,San Francisco 49ers,Kyle Shanahan,1.0,17.0
+2019,San Francisco 49ers,Kyle Shanahan,1.0,17.0
+2018,San Francisco 49ers,Kyle Shanahan,1.0,17.0
+2017,San Francisco 49ers,Kyle Shanahan,1.0,17.0
+2016,San Francisco 49ers,Chip Kelly,1.0,17.0
+2025,Arizona Cardinals,Drew Petzing,1.0,18.0
+2024,Arizona Cardinals,Drew Petzing,1.0,18.0
+2023,Arizona Cardinals,Drew Petzing,1.0,18.0
+2022,Arizona Cardinals,Kliff Kingsbury,1.0,18.0
+2021,Arizona Cardinals,Kliff Kingsbury,1.0,18.0
+2020,Arizona Cardinals,Kliff Kingsbury,1.0,17.0
+2019,Arizona Cardinals,Kliff Kingsbury,1.0,17.0
+2018,Arizona Cardinals,Mike McCoy,1.0,7.0
+2018,Arizona Cardinals,Byron Leftwich,8.0,17.0
+2017,Arizona Cardinals,Bruce Arians,1.0,17.0
+2016,Arizona Cardinals,Bruce Arians,1.0,17.0

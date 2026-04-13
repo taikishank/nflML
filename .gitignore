@@ -3,3 +3,14 @@
 /lib
 /lib64
 pyvenv.cfg
+*.claude
+CLAUDE.md
+/ignore
+/.ipynb_checkpoints
+/etc
+/share
+/src/__pycache__
+/src/features/__pycache__
+/src/predict/__pycache__
+/src/models/__pycache__
+/tests/__pycache__

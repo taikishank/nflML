@@ -1,0 +1,39 @@
+{
+  "labels": [
+    "run",
+    "screen",
+    "play_action",
+    "rpo",
+    "deep_shot",
+    "quick_game"
+  ],
+  "feature_columns": [
+    "down",
+    "ydstogo",
+    "yardline_100",
+    "qtr",
+    "half_seconds_remaining",
+    "game_seconds_remaining",
+    "score_differential",
+    "posteam_timeouts_remaining",
+    "defteam_timeouts_remaining",
+    "week",
+    "shotgun",
+    "no_huddle",
+    "goal_to_go",
+    "is_red_zone",
+    "is_two_minute",
+    "is_home",
+    "score_margin_pressure",
+    "is_large_deficit",
+    "is_large_lead",
+    "ydstogo_bucket",
+    "field_zone",
+    "drive_play_idx",
+    "prev_play_was_pass",
+    "drive_epa_so_far",
+    "personnel_grouping",
+    "drive_play_score_interaction",
+    "defense_db_count"
+  ]
+}

@@ -1,0 +1,51 @@
+# Layer 2 — situational XGBoost classifier over play concepts.
+#
+# Hyperparameters live here (not in code) per the brief's "config-driven
+# training" constraint. Any change to the model recipe should be a git diff
+# on this file, not a code edit.
+
+split:
+  # Time-based only. Train and val are carved out of the pre-test history so
+  # early stopping cannot leak into the test set.
+  train_seasons: [2022, 2023]
+  val_seasons: [2024]
+  test_seasons: [2025]
+
+model:
+  objective: multi:softprob
+  num_class: 6                 # must match len(LABELS) — enforced in code
+  eval_metric: mlogloss
+
+  # Training budget. Early stopping on the val set is the real regularizer;
+  # n_estimators is a ceiling, not a target.
+  n_estimators: 5000
+  early_stopping_rounds: 50
+
+  # Tree shape — modest depth, strong min_child_weight to resist the long
+  # tail of (down, distance, score, clock) combinations.
+  max_depth: 6
+  min_child_weight: 10
+  learning_rate: 0.05
+
+  # Sampling — both row and column subsampling for variance reduction.
+  subsample: 0.8
+  colsample_bytree: 0.8
+
+  # L2 regularization on leaf weights. We tune this once we see the val curve.
+  reg_lambda: 1.0
+
+  seed: 42
+  tree_method: hist
+
+  # Per-sample weighting on the training set. null = unweighted (true
+  # distribution); "balanced" = inverse-frequency weighting to fight the
+  # minority-class blindness on screen/PA/RPO. Val set is never weighted —
+  # see Layer2Model.fit docstring.
+  class_weight: null
+
+  # Minority-class oversampling. null = no oversampling (use class_weight alone).
+  # A float in (0, 1] brings each class up to at least that fraction of the
+  # majority class count by duplicating minority rows with replacement. Combines
+  # with class_weight: both can be active simultaneously.
+  # Typical starting point: 0.5 (half the majority count).
+  oversample: null
